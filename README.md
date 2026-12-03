@@ -5,7 +5,7 @@
  - 💻 Développement logiciel et programmation
  - 🐧 Linux, particulièrement Arch Linux
  - 🔐 Réseaux et cybersécurité
- - 🧪 Projets personnels et expérimentations
+ - 🚀 Projets personnels et expérimentations
 
 Tu trouveras ici différents projets réalisés dans le cadre de mes études ou simplement par curiosité.
 
